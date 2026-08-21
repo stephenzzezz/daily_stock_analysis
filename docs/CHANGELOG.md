@@ -110,6 +110,10 @@
 - 📝 **LiteLLM Proxy 文档**
   - 更新 `docs/full-guide.md`、`README.md`、`.env.example`，补充 LiteLLM Proxy 配置说明与冲突警告
 
+### 文档（#skip）
+- 🧭 新增 `docs/NEWCOMER_GUIDE.md` 新人上手指南，补充代码库结构、核心链路与两周学习路径
+- 📝 `README.md` 顶部导航新增「新人上手」入口，便于快速定位 onboarding 文档
+
 ## [3.2.11] - 2026-02-23
 
 ### 修复（#patch）
